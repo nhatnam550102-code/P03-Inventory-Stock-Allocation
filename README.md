@@ -128,7 +128,9 @@ Preparing inventory for Black Friday requires the team to manually analyse sales
 |Data availability \.     | High – Product sales, regional sales breakdown and current stock data are available from P01 and P02. However, real-time inventory data would be needed for fully automated updates.\|<br/>
 |Human judgment needed  \. | Medium – AI can analyse demand patterns and recommend stock allocation, but the Inventory Manager must review operational constraints, approve allocations and handle unexpected changes.
 |Estimated time saving\.| Approximately 50% (illustrative estimate) – For example, reducing manual analysis and allocation planning from 40 minutes to 20 minutes per review. This estimate would need to be validated through actual workflow testing. <br/>
+
 **Human-in-the-loop role:** The inventory manager reviews the AI-generated allocation plan, verifies current stock levels and operational feasibility, approves the final distribution strategy, and authorizes the execution of stock transfers or replenishment orders. Furthermore, the manager monitors the actual performance of the campaign and adjusts the allocation plan as demand shifts. <br/>
+
 **Scaling note:** This requirement can be expanded to accommodate a larger number of products, additional store locations, and various sales channels. Furthermore, it can be integrated with the company’s inventory management system to facilitate more frequent inventory analysis and support decisions regarding the allocation of goods. <br/>
 # ⚠️ Risks and Limitations
 |Risk|	Level| Mitigation \|<br/>
