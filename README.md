@@ -143,16 +143,16 @@ Preparing inventory for Black Friday requires the team to manually analyse sales
 **Overall Risk Rating: HIGH** –  Incorrect or impractical AI recommendations could cause stock shortages, delayed fulfilment and lost sales during a critical campaign. <br/>
 # 🔄 Version History
 **Prompt Development & Iteration – P01**<br/>
-**v2.1** — Initial Draft*
+**v2.1** — Initial Draft <br/>
 **Output:** AI generated a stock allocation table for all three products, with channel-level allocations and brief explanations. It also suggested inventory monitoring and stock reallocation strategies.<br/>
 **Observed effect:** The output was useful but lacked detailed allocation calculations and sufficient operational information. Some recommendations, such as the 2–3 day stock threshold and daily stock transfers, were not supported by the provided data.<br/>
 **Lesson learned:** The initial prompt lacked specific allocation criteria and operational details. I therefore improved the next version by providing more detailed input data, requiring allocation justifications based on historical sales proportions, and adding clearer constraints to prevent unsupported assumptions.<br/>
-**v2.2** – Improved Prompt
-**Change:** Added more detailed P01/P02 data, allocation justifications, reserve stock requirements and constraints to prevent unsupported assumptions.
-**Output:** Generated a more detailed allocation plan, explaining stock distribution, reserve management and inventory risks for each product.
-**Observed effect:** The output became more analytical and actionable than Version 1. However, some recommendations still assumed that reserve stock could be transferred immediately without confirming operational capacity.
-**Lesson learned:** More detailed instructions improved AI decision-making, but operational information is also necessary to ensure recommendations are realistic and feasible.
-**v2.3** – Improved Prompt
+**v2.2** – Improved Prompt<br/>
+**Change:** Added more detailed P01/P02 data, allocation justifications, reserve stock requirements and constraints to prevent unsupported assumptions.<br/>
+**Output:** Generated a more detailed allocation plan, explaining stock distribution, reserve management and inventory risks for each product.<br/>
+**Observed effect:** The output became more analytical and actionable than Version 1. However, some recommendations still assumed that reserve stock could be transferred immediately without confirming operational capacity.<br/>
+**Lesson learned:** More detailed instructions improved AI decision-making, but operational information is also necessary to ensure recommendations are realistic and feasible.<br/>
+**v2.3** – Improved Prompt<br/>
 **Output:** Produced a detailed allocation plan with stock distribution, reserve management and operational recommendations. <br/>
 **Observed effect:** Each version improved the analysis by adding clearer allocation criteria, stronger justifications and operational considerations.<br/>
 **Lesson learned:** Effective prompts require not only clear instructions but also sufficient data and realistic constraints to prevent unsupported AI recommendations.<br/>
