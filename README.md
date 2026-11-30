@@ -170,4 +170,5 @@ Self-assessment by the student, comparing AI-generated outputs against the promp
 | Overall                | 2.4/5      | 3.8/5      | 5/5        |
 # Related Prompts
 Previous in chain: [P01](https://github.com/nhatnam550102-code/01---Product-Inventory-Planning.git), [P02](https://github.com/nhatnam550102-code/P02-Sales-Demand-Analysis-Assistant.git)
-Next in chain: 
+Next in chain: [P04](https://github.com/nhatnam550102-code/P04-assitance.git)
+
